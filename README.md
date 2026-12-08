@@ -12,3 +12,13 @@ the point, the name and the tag pair that draws it.
 `index.json` lists every part with its count, its size and the latitude band it covers
 (`south`/`north`), so a reader picks the band a street falls in. The dataset is built from the
 country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks repository.
+
+## Cities
+
+The cities and towns this repository names — **0 cities**, **1 town** and 88 smaller settlements, 89 rows in all:
+
+| City | Kind | Latitude | Longitude |
+| --- | --- | ---: | ---: |
+| Tāfuna | town | -14.3278 | -170.7255 |
+
+Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
